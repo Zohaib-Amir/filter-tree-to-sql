@@ -1,0 +1,26 @@
+{
+  "name": "filter-tree-to-sql",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compile a JSON filter tree (And/Or/Not, field comparisons, relative dates) to parameterized Postgres SQL, checked against an in-memory evaluator.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --import tsx --test \"test/*.test.ts\"",
+    "example": "tsx examples/docs-examples.ts",
+    "naive": "tsx examples/naive-sql.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@ashbyhq/libpg-query-native": "0.2.0",
+    "@electric-sql/pglite": "0.6.3",
+    "@types/node": "22.20.8",
+    "fast-check": "4.11.0",
+    "libpg-query": "18.3.0",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2"
+  }
+}
